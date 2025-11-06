@@ -1,1 +1,0 @@
-The big issue you will run into when trying to run the NumericalWaveTank.jl project is the outdated version it was written on. This wiki will walk through the steps taken to get all files running smoothly on Julia 1.18.9; however, these steps should be useful for any version of Julia. 
