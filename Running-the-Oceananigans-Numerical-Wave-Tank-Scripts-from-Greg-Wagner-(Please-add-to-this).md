@@ -18,6 +18,7 @@ To activate the project:
 julia
 using Pkg
 Pkg.activate(".")
+Pkg.instantiate()
 Pkg.status()
 ```
 When activating, Julia will rewrite both the Manifest.toml and the Project.toml. Pkg.status() is just to verify all the dependencies are loaded in correctly. 
