@@ -64,7 +64,7 @@ Julia needs to have the following packages installed to set up a Julia based Ker
 ```
 pkg> add IJulia
 pkg> add Conda
-pkg> add Kernel Abstractions
+pkg> add KernelAbstractions
 ```
 These can all be added from the login node. 
 
