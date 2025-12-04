@@ -1,0 +1,1 @@
+Go to [this link](https://lib.stat.cmu.edu/R/CRAN/index.html) and click on Linux and follow the instructions. If `sudo apt update -qq` throws errors, ask Claude about it. I had issues with unrelated broken repositories that prevented `apt` from working properly.
