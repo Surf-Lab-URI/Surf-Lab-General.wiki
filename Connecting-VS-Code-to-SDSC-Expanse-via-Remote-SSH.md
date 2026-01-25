@@ -1,6 +1,6 @@
 # Connecting VS Code to SDSC Expanse via Remote SSH
 
-This guide was generated based on some troubleshooting I did with Claude Opus 4.5. It explains how to set up VS Code Remote SSH to work with SDSC Expanse compute nodes. An alternative solution is described in the piv-liteflownet-pytorch wiki, involving installing an older version of VS-Code that uses a less memory-intensive version of VS-Code server. But that solution stopped working for me on my Mac, so I have now opted for this solution, which should hopefully not break when VS-Code updates. I don't seem to be able to turn off updates, possibly because of URI security requirements. I can set updates to "none" in VS Code settings, but it doesn't do anything.
+This guide was generated based on some troubleshooting I did with Claude Opus 4.5. It explains how to set up VS Code Remote SSH to work with SDSC Expanse compute nodes. An alternative solution is described in the piv_liteflownet-pytorch wiki, involving installing an older version of VS-Code that uses a less memory-intensive version of VS-Code server. But that solution stopped working for me on my Mac, so I have now opted for this solution, which should hopefully not break when VS-Code updates. I don't seem to be able to turn off updates, possibly because of URI security requirements. I can set updates to "none" in VS Code settings, but it doesn't do anything.
 
 ## The Problem
 
